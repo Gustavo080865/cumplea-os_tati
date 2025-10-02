@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Cumpleaños Hermana 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fuente elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(120deg, #fff0f5, #fcd5ce, #f8cdda, #fbc2eb);
+      background-size: 400% 400%;
+      animation: fondo 18s ease infinite;
+      font-family: "Playfair Display", serif;
+    }
+
+    @keyframes fondo {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .tarjeta {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 50px;
+      border-radius: 25px;
+      box-shadow: 0 0 40px rgba(0, 0, 0, 0.25);
+      max-width: 750px;
+      text-align: center;
+      animation: aparecer 1.2s ease-out;
+    }
+
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: "Great Vibes", cursive;
+      font-size: 60px;
+      color: #b30059;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 22px;
+      color: #4a004e;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .firma {
+      margin-top: 25px;
+      font-style: italic;
+      font-size: 20px;
+      color: #5a0050;
+    }
+
+    .fecha {
+      font-size: 16px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    audio {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="tarjeta">
+    <h1>Feliz Cumpleaños Hermana 💖</h1>
+    <div class="fecha">02 de octubre</div>
+
+    <p>Hoy es un día muy especial porque celebramos tu vida. No solo cumples un año más, también sumas experiencias, aprendizajes y momentos que te hacen la persona única que eres.</p>
+
+    <p>Me siento afortunado de tenerte como hermana y de poder compartir contigo la vida.</p>
+
+    <p>Deseo que este nuevo año esté lleno de alegrías, salud y sueños cumplidos. Que la vida siempre te regale motivos para sonreír y rodearte de personas que te quieran bien.</p>
+
+    <p>¡Feliz cumpleaños! 🎉✨</p>
+
+    <div class="firma">Con cariño,<br>Gustavo</div>
+  </div>
+
+  <audio id="musicaFondo" autoplay loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+</body>
+</html>
